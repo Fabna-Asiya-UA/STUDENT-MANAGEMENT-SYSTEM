@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <h2>Update Student</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Name:</label>
+        <input type="text" class="form-control" name="name" value="{{ student.name }}" required><br>
+
+        <label>Email:</label>
+        <input type="email" class="form-control" name="email" value="{{ student.email }}" required><br>
+
+        <label>Course:</label>
+        <input type="text" class="form-control" name="course" value="{{ student.course }}" required><br>
+
+        <label>Join Date:</label>
+        <input type="date" class="form-control" name="join_date" value="{{ student.join_date }}" required><br>
+
+        <button class="btn btn-primary">Update</button>
+    </form>
+</div>
+{% endblock %}
