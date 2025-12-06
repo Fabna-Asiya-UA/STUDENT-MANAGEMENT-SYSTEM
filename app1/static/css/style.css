@@ -1,0 +1,5 @@
+.navbar-nav li:hover{
+    background-color:rgb(186, 129, 129);
+    border-radius: 10px;
+    border: 2px solid lightblue;
+}
